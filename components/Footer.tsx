@@ -40,6 +40,7 @@ export default function Footer() {
               <span className="hidden sm:inline">Home Batch Enquiry</span>
               <span className="sm:hidden">Enquiry</span>
             </a>
+            
             <div className="flex gap-2">
               {socialLinks.map((social) => (
                 <a
